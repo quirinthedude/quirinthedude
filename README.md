@@ -2,6 +2,8 @@
 
 I’m a software developer in training based in Basel, Switzerland. As a landscape gardener, I built dry stone walls and laid natural stone paving. Today I build web applications with JavaScript and TypeScript and explore how to search project notes with Python and SQLite.
 
+[Visit my website](https://quirinpflaum.ch/)
+
 ## [PAI Showcase](https://github.com/quirinthedude/pai-showcase) · Python and SQLite FTS5
 
 I started my personal AI project to find past decisions buried in long chat histories. That led me to a question I’m still working on. **How much of a question do the search results actually cover?**
@@ -19,16 +21,20 @@ The `--explain` option shows how the search ranks passages. A matching phrase ca
 
 ### [Memory](https://github.com/quirinthedude/memory) · TypeScript, SCSS and Vitest
 
+[Play Memory](https://memory.quirinpflaum.ch/) · [Source code](https://github.com/quirinthedude/memory)
+
 <p align="center">
-  <a href="https://github.com/quirinthedude/memory"><img width="640" src="assets/memory-code-vibes.png" alt="Code Vibes Memory game with a 6 by 6 board and four cards face up"></a>
+  <a href="https://memory.quirinpflaum.ch/"><img width="640" src="assets/memory-code-vibes.png" alt="Code Vibes Memory game with a 6 by 6 board and four cards face up"></a>
 </p>
 
 In this two-player matching game, what happens if you leave before the result appears? A [regression test](https://github.com/quirinthedude/memory/blob/c8536bea6bfb44565785fa24a2287ecef30cd723/tests/ui/result-screen.test.ts#L84-L100) advances a simulated clock and checks that the cancelled timer leaves the screen empty.
 
 ### [Join](https://github.com/quirinthedude/Join-Showcase) · JavaScript and Firebase REST
 
+[Try Join as a guest](https://join.quirinpflaum.ch/) · [Source code](https://github.com/quirinthedude/Join-Showcase)
+
 <p align="center">
-  <a href="https://github.com/quirinthedude/Join-Showcase"><img width="640" src="https://raw.githubusercontent.com/quirinthedude/Join-Showcase/main/assets/screenshots/join.png" alt="Join Kanban board with tasks organised by status"></a>
+  <a href="https://join.quirinpflaum.ch/"><img width="640" src="https://raw.githubusercontent.com/quirinthedude/Join-Showcase/main/assets/screenshots/join.png" alt="Join Kanban board with tasks organised by status"></a>
 </p>
 
 We built this Kanban board as a team at the Developer Akademie. I worked on navigation, integrating HTML templates and adapting the layout to different screen sizes.
